@@ -20,7 +20,7 @@ This repository provides a self-contained notebook implementation for geometry-a
 
 ## Dataset
 
-The simulation dataset (`oam_pcf_quadratic_dispersion_final.xlsx`) is available on Mendeley Data:
+The simulation dataset is available on Mendeley Data:
 
 - **Mendeley Data:** [https://data.mendeley.com/datasets/543pbywcbf/1](https://data.mendeley.com/datasets/543pbywcbf/1)
 
